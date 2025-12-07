@@ -1,0 +1,17 @@
+node_modules
+client/node_modules
+server/node_modules
+.build
+.env
+server/.env
+client/.env
+server/storage/tmp/*
+!server/storage/tmp/.gitkeep
+server/storage/magazines/*
+!server/storage/magazines/.gitkeep
+dist
+client/dist
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
